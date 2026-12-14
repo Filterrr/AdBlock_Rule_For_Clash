@@ -1,6 +1,6 @@
 # Title: AdBlock_Rule_For_Mihomo (Allowlist)
-# Generated: 2026-12-14 00:00:17 (UTC+8)
-# Total Items: 240 条
+# Generated: 2026-12-14 15:56:50 (UTC+8)
+# Total Items: 243 条
 # 用途: 功能性白名单例外。请在主拦截规则之前引用:
 #   rules:
 #     - RULE-SET,adblock-allow,DIRECT
@@ -85,6 +85,8 @@ payload:
 - DOMAIN-SUFFIX,developers.google.com
 - DOMAIN-SUFFIX,dfmc.com.cn
 - DOMAIN-SUFFIX,dig.bdurl.net
+- DOMAIN-SUFFIX,dotcounter.douyucdn.cn
+- DOMAIN-SUFFIX,dotserver.douyucdn.cn
 - DOMAIN-SUFFIX,down.sandai.net
 - DOMAIN-SUFFIX,download.adguard.com
 - DOMAIN-SUFFIX,dui88.com
@@ -175,6 +177,7 @@ payload:
 - DOMAIN-SUFFIX,resellerclub.com
 - DOMAIN-SUFFIX,revanced.net
 - DOMAIN-SUFFIX,rlogs.youdao.com
+- DOMAIN-SUFFIX,rtbapi.douyucdn.cn
 - DOMAIN-SUFFIX,s-plugins.wordpress.org
 - DOMAIN-SUFFIX,s.360.cn
 - DOMAIN-SUFFIX,s.optnx.com
