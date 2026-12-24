@@ -1,6 +1,6 @@
 # Title: AdBlock_Rule_For_Mihomo (Allowlist)
-# Generated: 2026-12-24 06:58:49 (UTC+8)
-# Total Items: 243 条
+# Generated: 2026-12-24 16:53:35 (UTC+8)
+# Total Items: 244 条
 # 用途: 功能性白名单例外。请在主拦截规则之前引用:
 #   rules:
 #     - RULE-SET,adblock-allow,DIRECT
@@ -42,6 +42,7 @@
 +.api.sec.miui.com
 +.api.shayujizhang.com
 +.api.vip.miui.com
++.apikey.map.qq.com
 +.app-advertise.zhihuishu.com
 +.app.chat.xiaomi.net
 +.appdownload.alicdn.com
