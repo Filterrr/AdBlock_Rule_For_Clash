@@ -1,6 +1,6 @@
 # Title: AdBlock_Rule_For_Mihomo (Allowlist)
-# Generated: 2026-12-28 17:50:52 (UTC+8)
-# Total Items: 231 条
+# Generated: 2026-12-29 04:50:10 (UTC+8)
+# Total Items: 244 条
 # 用途: 功能性白名单例外。请在主拦截规则之前引用:
 #   rules:
 #     - RULE-SET,adblock-allow,DIRECT
@@ -9,9 +9,12 @@
 payload:
 - DOMAIN-SUFFIX,17u.cn
 - DOMAIN-SUFFIX,360.cn
+- DOMAIN-SUFFIX,5471782.fls.doubleclick.net
 - DOMAIN-SUFFIX,a.market.xiaomi.com
 - DOMAIN-SUFFIX,a0.app.xiaomi.com
 - DOMAIN-SUFFIX,ac.dun.163.com
+- DOMAIN-SUFFIX,acs-m.daraz.com.bd
+- DOMAIN-SUFFIX,acs-m.daraz.pk
 - DOMAIN-SUFFIX,ad.10010.com
 - DOMAIN-SUFFIX,ad.abchina.com
 - DOMAIN-SUFFIX,ad.kazakinfo.com
@@ -65,6 +68,7 @@ payload:
 - DOMAIN-SUFFIX,chat.z.ai
 - DOMAIN-SUFFIX,chaturbate.com
 - DOMAIN-SUFFIX,click.discord.com
+- DOMAIN-SUFFIX,click.simba.taobao.com
 - DOMAIN-SUFFIX,click.yhd.com
 - DOMAIN-SUFFIX,client-uc.heytapmobi.com
 - DOMAIN-SUFFIX,cmts.iqiyi.com
@@ -126,7 +130,9 @@ payload:
 - DOMAIN-SUFFIX,lh3.googleusercontent.com
 - DOMAIN-SUFFIX,link.axios.com
 - DOMAIN-SUFFIX,local.adguard.org
+- DOMAIN-SUFFIX,log.mmstat.com
 - DOMAIN-SUFFIX,login.gaijin.net
+- DOMAIN-SUFFIX,manwa.me
 - DOMAIN-SUFFIX,mclick.simba.taobao.com
 - DOMAIN-SUFFIX,mdt.qq.com
 - DOMAIN-SUFFIX,metrics.aem.playstation.com
@@ -155,6 +161,7 @@ payload:
 - DOMAIN-SUFFIX,optimizely.com
 - DOMAIN-SUFFIX,oth.eve.mdt.qq.com
 - DOMAIN-SUFFIX,ozone.10jqka.com.cn
+- DOMAIN-SUFFIX,pagead.l.doubleclick.net
 - DOMAIN-SUFFIX,paypalobjects.com
 - DOMAIN-SUFFIX,pgpartner.com
 - DOMAIN-SUFFIX,pics.porn300.com
@@ -178,6 +185,7 @@ payload:
 - DOMAIN-SUFFIX,s.youtube.com
 - DOMAIN-SUFFIX,s1.wp.com
 - DOMAIN-SUFFIX,s2.kskwai.com
+- DOMAIN-SUFFIX,sax.sina.com.cn
 - DOMAIN-SUFFIX,sentry.io
 - DOMAIN-SUFFIX,sgqcvfjvr.onet.pl
 - DOMAIN-SUFFIX,shayujizhang.com
@@ -187,6 +195,7 @@ payload:
 - DOMAIN-SUFFIX,simg.sinajs.cn
 - DOMAIN-SUFFIX,smetrics.aem.playstation.com
 - DOMAIN-SUFFIX,sms.ads.heytapmobi.com
+- DOMAIN-SUFFIX,sobot.com
 - DOMAIN-SUFFIX,srv.sec.miui.com
 - DOMAIN-SUFFIX,ssl.msdk.qq.com
 - DOMAIN-SUFFIX,stat.10jqka.com.cn
@@ -214,6 +223,7 @@ payload:
 - DOMAIN-SUFFIX,tongji.baidu.com
 - DOMAIN-SUFFIX,tracker.ai.xiaomi.com
 - DOMAIN-SUFFIX,tracker.yhd.com
+- DOMAIN-SUFFIX,trk.ecomm.lenovo.com
 - DOMAIN-SUFFIX,txt.go.sohu.com
 - DOMAIN-SUFFIX,upqzfile.com
 - DOMAIN-SUFFIX,uprising.kip.pro
@@ -224,15 +234,18 @@ payload:
 - DOMAIN-SUFFIX,vk.com
 - DOMAIN-SUFFIX,vmat.gtimg.com
 - DOMAIN-SUFFIX,vv.video.qq.com
+- DOMAIN-SUFFIX,wan.douyu.com
 - DOMAIN-SUFFIX,webstatic.nero.com
 - DOMAIN-SUFFIX,wl.jd.com
 - DOMAIN-SUFFIX,wl.spotify.com
 - DOMAIN-SUFFIX,wtradv.market.xiaomi.com
 - DOMAIN-SUFFIX,www.360.cn
+- DOMAIN-SUFFIX,www.googleadservices.com
 - DOMAIN-SUFFIX,www.haier.com
 - DOMAIN-SUFFIX,www.paypalobjects.com
 - DOMAIN-SUFFIX,www.yhd.com
 - DOMAIN-SUFFIX,wximg.wxs.qq.com
+- DOMAIN-SUFFIX,x2.ifengimg.com
 - DOMAIN-SUFFIX,xycdn.com.gslb.kuiniuca.com
 - DOMAIN-SUFFIX,yhd.com
 - DOMAIN-SUFFIX,ynuf.aliapp.org
