@@ -1,6 +1,6 @@
 # Title: AdBlock_Rule_For_Mihomo (Allowlist)
-# Generated: 2026-12-28 06:18:11 (UTC+8)
-# Total Items: 244 条
+# Generated: 2026-12-28 17:50:55 (UTC+8)
+# Total Items: 235 条
 # 用途: 功能性白名单例外。请在主拦截规则之前引用:
 #   rules:
 #     - RULE-SET,adblock-allow,DIRECT
@@ -8,12 +8,9 @@
 
 +.17u.cn
 +.360.cn
-+.5471782.fls.doubleclick.net
 +.a.market.xiaomi.com
 +.a0.app.xiaomi.com
 +.ac.dun.163.com
-+.acs-m.daraz.com.bd
-+.acs-m.daraz.pk
 +.ad.10010.com
 +.ad.abchina.com
 +.ad.kazakinfo.com
@@ -67,7 +64,6 @@
 +.chat.z.ai
 +.chaturbate.com
 +.click.discord.com
-+.click.simba.taobao.com
 +.click.yhd.com
 +.client-uc.heytapmobi.com
 +.cmts.iqiyi.com
@@ -129,7 +125,6 @@
 +.lh3.googleusercontent.com
 +.link.axios.com
 +.local.adguard.org
-+.log.mmstat.com
 +.login.gaijin.net
 +.manwa.me
 +.mclick.simba.taobao.com
@@ -160,7 +155,6 @@
 +.optimizely.com
 +.oth.eve.mdt.qq.com
 +.ozone.10jqka.com.cn
-+.pagead.l.doubleclick.net
 +.paypalobjects.com
 +.pgpartner.com
 +.pics.porn300.com
@@ -184,7 +178,6 @@
 +.s.youtube.com
 +.s1.wp.com
 +.s2.kskwai.com
-+.sax.sina.com.cn
 +.sentry.io
 +.sgqcvfjvr.onet.pl
 +.shayujizhang.com
@@ -222,7 +215,6 @@
 +.tongji.baidu.com
 +.tracker.ai.xiaomi.com
 +.tracker.yhd.com
-+.trk.ecomm.lenovo.com
 +.txt.go.sohu.com
 +.upqzfile.com
 +.uprising.kip.pro
@@ -239,7 +231,6 @@
 +.wl.spotify.com
 +.wtradv.market.xiaomi.com
 +.www.360.cn
-+.www.googleadservices.com
 +.www.haier.com
 +.www.paypalobjects.com
 +.www.yhd.com
