@@ -1,6 +1,6 @@
 # Title: AdBlock_Rule_For_Mihomo (Allowlist)
-# Generated: 2026-12-31 07:39:04 (UTC+8)
-# Total Items: 244 条
+# Generated: 2026-12-31 17:28:26 (UTC+8)
+# Total Items: 247 条
 # 用途: 功能性白名单例外。请在主拦截规则之前引用:
 #   rules:
 #     - RULE-SET,adblock-allow,DIRECT
@@ -82,6 +82,8 @@ payload:
 - DOMAIN-SUFFIX,conn3.coloros.com
 - DOMAIN-SUFFIX,conn4.coloros.com
 - DOMAIN-SUFFIX,conn5.coloros.com
+- DOMAIN-SUFFIX,cu-cn-north00001.gala.convection.cn
+- DOMAIN-SUFFIX,cu-cn-north00002.gala.convection.cn
 - DOMAIN-SUFFIX,data.kuiniuca.com
 - DOMAIN-SUFFIX,developers.google.com
 - DOMAIN-SUFFIX,dfmc.com.cn
@@ -133,6 +135,7 @@ payload:
 - DOMAIN-SUFFIX,log.mmstat.com
 - DOMAIN-SUFFIX,login.gaijin.net
 - DOMAIN-SUFFIX,manwa.me
+- DOMAIN-SUFFIX,mathtype.cn
 - DOMAIN-SUFFIX,mclick.simba.taobao.com
 - DOMAIN-SUFFIX,mdt.qq.com
 - DOMAIN-SUFFIX,metrics.aem.playstation.com

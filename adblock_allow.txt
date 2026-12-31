@@ -1,6 +1,6 @@
 # Title: AdBlock_Rule_For_Mihomo (Allowlist)
-# Generated: 2026-12-31 07:39:07 (UTC+8)
-# Total Items: 244 条
+# Generated: 2026-12-31 17:28:31 (UTC+8)
+# Total Items: 247 条
 # 用途: 功能性白名单例外。请在主拦截规则之前引用:
 #   rules:
 #     - RULE-SET,adblock-allow,DIRECT
@@ -81,6 +81,8 @@
 +.conn3.coloros.com
 +.conn4.coloros.com
 +.conn5.coloros.com
++.cu-cn-north00001.gala.convection.cn
++.cu-cn-north00002.gala.convection.cn
 +.data.kuiniuca.com
 +.developers.google.com
 +.dfmc.com.cn
@@ -132,6 +134,7 @@
 +.log.mmstat.com
 +.login.gaijin.net
 +.manwa.me
++.mathtype.cn
 +.mclick.simba.taobao.com
 +.mdt.qq.com
 +.metrics.aem.playstation.com
